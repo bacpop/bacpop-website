@@ -82,16 +82,6 @@ _mjrussell at ebi dot ac dot uk_
 
 _github: https://github.com/mtrsl_
 
-**Jackie Toussaint** is a postdoctoral fellow.
-
-{{< figure src="/images/group/jacqueline_toussaint.jpg" >}}
-
-I develop bacterial GWAS and pangenome graphing methods; more broadly, I'm interested in Bayesian and machine learning models for bacterial population genomics with an emphasis on big data. I joined the Lees group as a PhD student in 2022, and have continued my work as a postdoctoral fellow this year.
-
-_lilyjacqueline at ebi dot ac dot uk_
-
-_github: https://github.com/qtoussaint_
-
 **Johanna von Wachsmann** is a PhD student (based in [Rob Finn's](https://www.ebi.ac.uk/research/finn/) lab).
 
 {{< figure src="/images/group/johanna_von_wachsmann_photo.jpeg" >}}
@@ -116,28 +106,6 @@ In my fellowship, I work across the Lees Group, Bateman Group and [Harrison Grou
 _oxie at ebi dot ac dot uk_
 
 _github: https://github.com/oulixie_
-
-**Jose Fierro Bustos** is a Trainee
-
-{{< figure src="/images/group/jose_fierro_photo.jpeg" width="25%">}}
-
-I have a bachelor's degree in Molecular Biotechnology and am currently a master's student in Bioinformatics. After an undergraduate background focused on wet-lab work, I transitioned into bioinformatics, specialising in metagenomics from extreme environments and the research and annotation of horizontal transference genes (HTGs) in environmental and clinical samples. I have now joined the Lees Group as a Trainee, where I'm working on promoter identification and characterisation in *Streptococcus pneumoniae*.
-
-_fierro at ebi dot ac dot uk_
-
-_github: https://github.com/JoseFierroB_
-
-**Varunika Savla** is a Visiting Intern
-
-{{< figure src="/images/group/varunika_savla_photo.jpg" width="25%">}}
-
-I completed my MSc in Bioinformatics at Univeristy of Michigan, where I worked on projects involving virtual screening, protein-ligand interactions, and machine learning approaches for drug discovery. Before that, I earned a BSc in Biochemistry and Chemical Biology from Wayne State University, where I worked on a project involving molecular dynamics.
-
-My research interests lie in structural biology and machine learning approaches for studying proteins. My project is in collaboration with the Wellcome Sanger Institute and involves evaluating and benchmarking protein structure search methods to identify structural homologs of bacterial capsular synthesis proteins.
-
-_savla at ebi dot ac dot uk_
-
-_github: https://github.com/vmsavla_
 
 **Clara Rehmann** is a postdoctoral fellow
 
@@ -174,6 +142,12 @@ I completed my BA in Biology at the University of Oxford, where I specialised in
 _dickinson at ebi dot ac dot uk_
 
 ### Alumni
+
+**Jackie Toussaint** (2022-2026) was a PhD student, and founding group member.
+
+**Varunika Salva** (2026) was an intern from the University of Michigan.
+
+**Jose Fierro Bustos** (2026) was an intern from the University of Chile.
 
 **Ina Campan** (2026) was an intern from ENSAE Paris.
 
@@ -228,6 +202,12 @@ _dickinson at ebi dot ac dot uk_
 ## Social and photos
 
 ### 2026
+
+### Winter away day
+
+{{< figure src="/images/group/2026_xmas_1.jpg" caption="White elephant">}}
+
+{{< figure src="/images/group/2026_xmas_2.jpg">}}
 
 ### Group Retreat, Kingham. October 2026
 
